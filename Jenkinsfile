@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Run App') {
             steps {
-                bat '"//Library//Frameworks//Python.framework//Versions//3.15//bin//python3" app.py'
+                bat '"/Library/Frameworks/Python.framework/Versions/3.15/bin/python3" app.py'
             }
         }
         stage('Build Image') {
